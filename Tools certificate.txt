@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tool Test Certificate Verification</title>
+  <style>
+    :root{
+      --primary:#0f2a44;
+      --accent:#1f7ae0;
+      --success:#16a34a;
+      --bg:#f4f7fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+      Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji",
+      "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+      background:linear-gradient(180deg,#eef3ff, var(--bg));
+      color:#0b1220;
+    }
+    header{
+      background:linear-gradient(135deg, var(--primary), #143a63);
+      color:#fff;
+      padding:22px 16px;
+    }
+    .container{max-width:960px;margin:0 auto;padding:16px}
+    .brand{
+      display:flex;align-items:center;gap:12px;
+    }
+    .logo{
+      width:44px;height:44px;border-radius:10px;
+      background:#fff;color:var(--primary);
+      display:grid;place-items:center;font-weight:800;
+    }
+    .brand h1{font-size:20px;margin:0}
+    .brand p{margin:0;color:#cfe3ff;font-size:13px}main{padding:20px 0}
+.card{
+  background:var(--card);
+  border-radius:16px;
+  box-shadow:0 10px 24px rgba(15,42,68,.12);
+  padding:20px;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#eaf2ff;color:var(--accent);
+  padding:6px 10px;border-radius:999px;font-size:13px;font-weight:600;
+}
+.status{
+  display:flex;align-items:center;gap:12px;margin:16px 0;
+}
+.status .dot{
+  width:14px;height:14px;border-radius:50%;background:var(--success);
+  box-shadow:0 0 0 6px rgba(22,163,74,.15);
+}
+.status h2{margin:0;font-size:22px}
+.grid{
+  display:grid;grid-template-columns:1fr;gap:14px
+}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.field{
+  background:#f8fafc;border:1px solid #e5e7eb;border-radius:12px;padding:12px
+}
+.label{font-size:12px;color:var(--muted)}
+.value{font-weight:700;margin-top:4px}
+
+.note{
+  margin-top:16px;background:#fff7ed;border:1px dashed #fed7aa;
+  border-radius:12px;padding:12px;color:#9a3412;font-size:13px
+}
+.actions{
+  display:flex;flex-wrap:wrap;gap:10px;margin-top:18px
+}
+.btn{
+  border:none;border-radius:12px;padding:12px 14px;font-weight:700;
+  cursor:pointer
+}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{background:#eef2ff;color:#3730a3}
+
+footer{
+  padding:18px 0;color:var(--muted);font-size:12px
+}
+.divider{height:1px;background:#e5e7eb;margin:16px 0}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div class="logo">J</div>
+        <div>
+          <h1>JACOBS</h1>
+          <p>Tools Test Certificate – QR Verification</p>
+        </div>
+      </div>
+    </div>
+  </header>  <main class="container">
+    <div class="card">
+      <span class="badge">QR Scan Successful</span><div class="status">
+    <span class="dot"></span>
+    <h2>Status: PASSED</h2>
+  </div>
+
+  <div class="grid">
+    <div class="field">
+      <div class="label">Certificate No.</div>
+      <div class="value">JAC/TT/2026/___</div>
+    </div>
+    <div class="field">
+      <div class="label">Client Name</div>
+      <div class="value">Jacobs</div>
+    </div>
+    <div class="field">
+      <div class="label">Vehicle Registration No.</div>
+      <div class="value">MH-XX-AB-1234</div>
+    </div>
+    <div class="field">
+      <div class="label">Tool Description</div>
+      <div class="value">__________________</div>
+    </div>
+    <div class="field">
+      <div class="label">Test Conducted On</div>
+      <div class="value">__/__/2026</div>
+    </div>
+    <div class="field">
+      <div class="label">Valid Upto</div>
+      <div class="value">__/__/2027</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="field">
+    <div class="label">Tested As Per</div>
+    <div class="value">Applicable Industry Safety Standards (Visual & Functional Test)</div>
+  </div>
+
+  <div class="note">
+    This certificate is valid only for the above-mentioned tool and vehicle.
+    Any alteration, duplication, or misuse will render this certificate invalid.
+    QR-based verification is mandatory before tool usage.
+  </div>
+
+  <div class="actions">
+    <button class="btn primary">Download Certificate (PDF)</button>
+    <button class="btn ghost">Contact Issuing Authority</button>
+  </div>
+</div>
+
+<footer>
+  <div class="divider"></div>
+  © 2026 Authorized Safety Testing Agency. All rights reserved.
+</footer>
+
+  </main>
+</body>
+</html>
